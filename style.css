@@ -234,7 +234,7 @@ nav {
 
 .compare-specs {
     padding: 20px;
-    display: flex; /* Makes the wrapper a flex item too if needed */
+    display: flex; 
 }
 
 .compare-specs ul {
@@ -242,7 +242,7 @@ nav {
     flex-direction: column;
     gap: 12px;
     margin: 0;
-    padding-left: 20px; /* Keeps bullet points visible */
+    padding-left: 20px; 
 }
 
 .compare-specs li {
@@ -255,7 +255,7 @@ nav {
     color: #0f172a;
 }
 
-/* Page 4: Consultation Form */
+
 .form-container {
     display: flex;
     flex-direction: column;
@@ -297,7 +297,6 @@ label {
     color: #0f172a;
 }
 
-/* Footer */
 footer {
     display: flex;
     justify-content: center;
